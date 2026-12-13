@@ -1,0 +1,10 @@
+
+# Private database configuration
+includes/config.php
+
+# Temporary files
+*.log
+.DS_Store
+
+# Private database backups
+*.sql
